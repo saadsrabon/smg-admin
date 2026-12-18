@@ -117,7 +117,10 @@ export type CmsSection = {
   sectionKey: string;
   contentEn: Record<string, unknown>;
   contentBn: Record<string, unknown>;
-  updatedAt: string;
+  /** Built-in default content, used as templates for new list items. */
+  defaultsEn?: Record<string, unknown>;
+  defaultsBn?: Record<string, unknown>;
+  updatedAt: string | null;
 };
 
 export type GalleryCategory = {
