@@ -63,7 +63,7 @@ const HINTS: Record<string, string> = {
 const LONG_TEXT_KEYS = new Set([
   'content', 'description', 'storyBody', 'statement', 'purpose', 'subtitle', 'quote',
   'usOfficeAddress', 'address', 'signature', 'seoDescription', 'ctaText', 'successMessage', 'errorMessage',
-  'formSuccess', 'formError',
+  'formSuccess', 'formError', 'storyIntro', 'text',
 ]);
 
 /** Lists whose items are fixed (can be reordered or toggled, not added or removed). */
