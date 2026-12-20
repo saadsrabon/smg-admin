@@ -17,7 +17,7 @@ const navItems = [
   { to: '/', icon: LayoutDashboard, label: 'Dashboard', roles: ['super_admin', 'admin', 'manager', 'media_manager'] },
   { to: '/media/gallery', icon: Image, label: 'Gallery', roles: ['super_admin', 'admin', 'media_manager'] },
   { to: '/media/categories', icon: FolderOpen, label: 'Categories', roles: ['super_admin', 'admin', 'media_manager'] },
-  { to: '/cms/homepage', icon: FileText, label: 'Homepage CMS', roles: ['super_admin', 'admin', 'manager', 'media_manager'] },
+  { to: '/cms/homepage', icon: FileText, label: 'Website content', roles: ['super_admin', 'admin', 'manager', 'media_manager'] },
   { to: '/cms/founder-modal', icon: MessageSquare, label: 'Founder Modal', roles: ['super_admin', 'admin', 'manager'] },
   { to: '/cms/preview', icon: Eye, label: 'Preview', roles: ['super_admin', 'admin', 'manager', 'media_manager'] },
   { to: '/users', icon: Users, label: 'Users', roles: ['super_admin'] },
